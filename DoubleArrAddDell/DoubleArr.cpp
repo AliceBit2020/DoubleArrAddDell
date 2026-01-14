@@ -12,10 +12,22 @@ void Init(int** ptr, int row, int col)
         for (int j = 0; j < col; j++)
             ptr[i][j] = i * j;////65  
     }
+    cout << "INT " << endl;
+}
+
+void Init(char** ptr, int row, int col)
+{
+    for (int i = 0; i < row; i++)
+    {
+
+        for (int j = 0; j < col; j++)
+            ptr[i][j] = 0;
+    }
 }
 
 void InitRand(int** ptr, int row, int col, int min, int max)
 {
+    srand(0);
     for (int i = 0; i < row; i++)
     {
 
@@ -25,18 +37,23 @@ void InitRand(int** ptr, int row, int col, int min, int max)
     }
 }
 
-void Out(int** ptr, int row, int col)
+void InitCin(int** ptr, int row, int col)
 {
-    cout << endl;
-    for (int i = 0; i < row; i++)
-    {
-        for (int j = 0; j < col; j++)
 
-            cout << ptr[i][j] << "\t";
-        cout << endl;
-
-    }
 }
+
+//void Out(int** ptr, int row, int col)
+//{
+//    cout << endl;
+//    for (int i = 0; i < row; i++)
+//    {
+//        for (int j = 0; j < col; j++)
+//
+//            cout << ptr[i][j] << "\t";
+//        cout << endl;
+//
+//    }
+//}
 
 void AddRow(int**& ptr, int* add_row, int& row)
 

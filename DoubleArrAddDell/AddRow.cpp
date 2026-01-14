@@ -1,4 +1,4 @@
-#include<windows.h>
+п»ї#include<windows.h>
 #include <iostream>
 #include "DoubleArr.h"
 
@@ -11,14 +11,31 @@ int main()
 {
     setlocale(LC_ALL, "ru");
 
-    // Двумерный динамический  массив указателей
+    int row1 = 4;
+    int col1 = 3;
+    double** ptrrD = new double* [row1];
+    for (int i = 0; i < row1; i++)
+        ptrrD[i] = new double[col1];
+
+
+    Init(ptrrD, row1, col1);
+    Out(ptrrD, row1, col1);
+
+    DelRowByIndex(ptrrD, 2, row1);
+    Out(ptrrD, row1, col1);
+
+
+
+
+
+    // Р”РІСѓРјРµСЂРЅС‹Р№ РґРёРЅР°РјРёС‡РµСЃРєРёР№  РјР°СЃСЃРёРІ СѓРєР°Р·Р°С‚РµР»РµР№
     int row = 4;
     int col = 3;
-    int** ptrr = new int* [row];
+    int** ptrr = new int* [row];//
 
 
     for (int i = 0; i < row; i++)
-        ptrr[i] = new int[col];/////каждый указатель массива направляем на динамическую память
+        ptrr[i] = new int[col];/////РєР°Р¶РґС‹Р№ СѓРєР°Р·Р°С‚РµР»СЊ РјР°СЃСЃРёРІР° РЅР°РїСЂР°РІР»СЏРµРј РЅР° РґРёРЅР°РјРёС‡РµСЃРєСѓСЋ РїР°РјСЏС‚СЊ
 
     Init(ptrr, row, col);
     Out(ptrr, row, col);
