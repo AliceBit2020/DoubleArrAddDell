@@ -1,4 +1,4 @@
-#pragma once
+п»ї#pragma once
 
 
 #include<windows.h>
@@ -50,13 +50,13 @@ void DelRowByIndex(T**& ptr, int ind_row, int& row)
 
 
 void Init(int** ptr, int row, int col);
-void Init(char** ptr, int row, int col);////   спецификация
+void Init(char** ptr, int row, int col);////   СЃРїРµС†РёС„РёРєР°С†РёСЏ
 
 void InitRand(int** ptr, int row, int col, int min, int max);
 void InitCin(int** ptr, int row, int col);
 
 
-/////Передача двовимірного масиву у функцію  для роботи з елементами масиву : вивести на екран елементи, ініціалізувати..
+/////РџРµСЂРµРґР°С‡Р° РґРІРѕРІРёРјС–СЂРЅРѕРіРѕ РјР°СЃРёРІСѓ Сѓ С„СѓРЅРєС†С–СЋ  РґР»СЏ СЂРѕР±РѕС‚Рё Р· РµР»РµРјРµРЅС‚Р°РјРё РјР°СЃРёРІСѓ : РІРёРІРµСЃС‚Рё РЅР° РµРєСЂР°РЅ РµР»РµРјРµРЅС‚Рё, С–РЅС–С†С–Р°Р»С–Р·СѓРІР°С‚Рё..
 //void Init(int** ptr, int row, int col);
 
 template <typename T>
@@ -75,11 +75,11 @@ void Out(T** ptr, int row, int col)
 
 
 
-//////Будемо перестворювати масив:  додати строку, видалити строку  , тому двовимірний масив int** передаємо за посиланням &
+//////Р‘СѓРґРµРјРѕ РїРµСЂРµСЃС‚РІРѕСЂСЋРІР°С‚Рё РјР°СЃРёРІ:  РґРѕРґР°С‚Рё СЃС‚СЂРѕРєСѓ, РІРёРґР°Р»РёС‚Рё СЃС‚СЂРѕРєСѓ  , С‚РѕРјСѓ РґРІРѕРІРёРјС–СЂРЅРёР№ РјР°СЃРёРІ int** РїРµСЂРµРґР°С”РјРѕ Р·Р° РїРѕСЃРёР»Р°РЅРЅСЏРј &
 void AddRow(int**& ptr, int* add_row, int& row);
 
 void Copy(int** ptr_old,int** ptr_new,  int row_old, int col_old);
-void Copy_s(int** ptr_old, int** ptr_new, int row_old, int col_old, int row_new, int col_new);  ///// create definition
+void Copy_s(int** ptr_old, int** ptr_new, int row_old, int col_old, int row_new, int col_new);  ///// create //definition
 
 void DelLast(int**& ptr, int& row);
 

@@ -35,7 +35,7 @@ int main()
 
 
     for (int i = 0; i < row; i++)
-        ptrr[i] = new int[col];/////каждый указатель массива направляем на динамическую память
+        ptrr[i] = new int[col];/////каждый указатель массива направляем на динамическую память//
 
     Init(ptrr, row, col);
     Out(ptrr, row, col);
